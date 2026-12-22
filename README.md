@@ -10,6 +10,8 @@ Contents:
 
 - Coding results.
 
+- Supplementary_Table_S1_Review_Level_Polarity_Data
+
 （The corpus files and UAM CorpusTool annotation project are provided as compressed archives to facilitate download, storage, and distribution while preserving the original file structure.）
 
 Software:
